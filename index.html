@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Student Portal</h1>
+
+        <div class="content-container">
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Search">
+                <button id="searchBtn">Search</button>
+            </div>
+
+            <div class="button-group">
+                <button id="sortAZ">Sort A→Z</button>
+                <button id="sortZA">Sort Z→A</button>
+                <button id="sortMarks">Sort By Marks</button>
+                <button id="filterPassing">Sort By Passing</button>
+                <button id="sortClass">Class</button>
+                <button id="sortGender">Sort By Gender</button>
+            </div>
+
+            <div id="mainTableView" class="table-wrapper">
+                <table id="studentTable">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Gender</th>
+                            <th>Class</th>
+                            <th>Marks</th>
+                            <th>Passing</th>
+                            <th>Email</th>
+                        </tr>
+                    </thead>
+                    <tbody id="studentTableBody"></tbody>
+                </table>
+            </div>
+
+            <div id="genderTablesView" style="display: none;">
+                <h2>Female Students</h2>
+                <div class="table-wrapper">
+                    <table class="gender-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Name</th>
+                                <th>Class</th>
+                                <th>Marks</th>
+                                <th>Passing</th>
+                                <th>Email</th>
+                            </tr>
+                        </thead>
+                        <tbody id="femaleTableBody"></tbody>
+                    </table>
+                </div>
+
+                <h2>Male Students</h2>
+                <div class="table-wrapper">
+                    <table class="gender-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Name</th>
+                                <th>Class</th>
+                                <th>Marks</th>
+                                <th>Passing</th>
+                                <th>Email</th>
+                            </tr>
+                        </thead>
+                        <tbody id="maleTableBody"></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+
+    </div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
